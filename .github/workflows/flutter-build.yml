@@ -678,6 +678,12 @@ jobs:
         with:
           version: ${{ env.LLVM_VERSION }}
 
+      - name: Install unzip
+        shell: bash
+        run: |
+          choco install unzip --yes --no-progress
+          command -v unzip
+
       - name: Install Rust toolchain
         shell: bash
         run: |
