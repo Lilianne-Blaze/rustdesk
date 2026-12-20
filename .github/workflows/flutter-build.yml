@@ -2527,7 +2527,6 @@ jobs:
   # the drm backend and libdrmtap, off until allow-drm-capture is on.
   # Built only when uploading (nightly, tags), as build-rustdesk-linux builds aarch64.
   build-rustdesk-linux-riscv64:
-    if: ${{ inputs.upload-artifact }}
     #if: ${{ inputs.upload-artifact }}
     if: false # win32/win64 builds only; non-Windows disabled
     needs: [generate-bridge]
